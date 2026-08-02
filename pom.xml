@@ -77,6 +77,19 @@
         <maven.source.plugin.version>3.3.1</maven.source.plugin.version>
     </properties>
 
+
+    <repositories>
+
+        <repository>
+
+            <id>github-releases</id>
+
+            <url>https://maven.pkg.github.com/ow-rechtsanwaltsgesellschaft-mbh/releases</url>
+
+        </repository>
+
+    </repositories>
+
     <dependencies>
         <dependency>
             <groupId>jakarta.xml.bind</groupId>
